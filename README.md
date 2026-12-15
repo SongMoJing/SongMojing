@@ -4,13 +4,11 @@
 
 - 大数据技术专业学生，独立开发者
 - 热衷于软件开发、系统架构与计算机技术
-- 偏爱 Kotlin 和 Rust，追求简洁、安全、优雅的代码
 
 ---
 
 - Big Data Technology student and independent developer.
 - Passionate about software development, system architecture, and computer technology.
-- Prefer Kotlin and Rust, pursuing clean, safe, and elegant code.
 
 ## Technology Stack / 技术栈
 
@@ -45,4 +43,4 @@
 - Email (Outlook): [Song_Mojing@outlook.com](mailto:Song_Mojing@outlook.com)
 - Email (Software support): [developer_songmojing@outlook.com](mailto:developer_songmojing@outlook.com)
 - GitHub: [@SongMojing](https://github.com/SongMojing)
-- QQ: [@松蓦箐](https://qm.qq.com/q/ufQXcIxUMa)
+- QQ: [@松蓦箐 (963653698)](https://qm.qq.com/q/ufQXcIxUMa)
